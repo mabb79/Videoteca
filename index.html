@@ -6,6 +6,15 @@
     <title>Practica HTML Mamadou Barry</title>
 
     <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background-color: gainsboro;
+        font-family: Arial, Helvetica, sans-serif;
+        color: dimgray;
+      }
       header {
         display: flex;
         justify-content: space-between;
@@ -38,17 +47,20 @@
         background-color: white;
         border-left: 4px solid orange;
         border-radius: 6px;
-        padding: 10px;
-        margin: 15px 0;
+        padding: 14px 18px;
+        margin-bottom: 20px;
       }
       .indice h1 {
-        font-size: 22px;
+        font-size: 20px;
         color: #483d8b;
         margin-top: 0;
-        margin-bottom: 8px;
+        margin-bottom: 10px;
+      }
+      .indice li {
+        margin-bottom: 5px;
       }
       .indice ol {
-        padding-left: 25px;
+        padding-left: 22px;
         margin: 0;
       }
       .indice a {
@@ -66,16 +78,25 @@
         <a href="#horario">Horario</a>
       </nav>
     </header>
-    <main>
-      <div class="indice">
-        <h1>Índice</h1>
-        <ol>
-          <li><a href="#dune">Dune</a></li>
-          <li><a href="#matilda">Matilda</a></li>
-          <li><a href="#bohemianrhapsody">Bohemian rhapsody</a></li>
-        </ol>
+
+    <main id="catalogo">
+      <div class="top-section">
+        <div class="indice">
+          <h1>Índice</h1>
+          <ol>
+            <li><a href="#dune">Dune</a></li>
+            <li><a href="#matilda">Matilda</a></li>
+            <li><a href="#bohemianrhapsody">Bohemian rhapsody</a></li>
+          </ol>
+        </div>
+
+        <aside class="sabias-que">
+          <h2>¿Sabías que...?</h2>
+          <p>Puedes renovar un préstamo dos veces.</p>
+        </aside>
       </div>
-      <article>
+
+      <article id="dune">
         <h2 class="movieTitle">Dune</h2>
         <p>La nueva película ya está disponible</p>
         <p>
@@ -87,7 +108,7 @@
           />
         </p>
       </article>
-      <article>
+      <article id="matilda">
         <h2 class="movieTitle">Matilda</h2>
         <p>Dos ejemplares nuevos en la sección infantil.</p>
         <p>
@@ -99,7 +120,7 @@
           />
         </p>
       </article>
-      <article>
+      <article id="bohemianrhapsody">
         <h2 class="movieTitle">Bohemian rhapsody</h2>
         <p>Disfruta de la música y la carrera de Queen</p>
         <iframe
@@ -110,16 +131,15 @@
           allowfullscreen
         ></iframe>
       </article>
-      <aside>
-        <h2>¿Sabías que...?</h2>
-        <p>Puedes renovar un préstamo dos veces.</p>
-        <p>IES Islas Filipinas · Abierto de 8:30 a 14:30</p>
-        <form>
-          <label for="correo"><b>Suscríbete </b> Email:</label>
-          <input type="email" id="correo" name="correo" required />
-          <input type="submit" value="Enviar" />
-        </form>
-      </aside>
     </main>
+
+    <footer id="horario">
+      <p>IES Islas Filipinas · Abierto de 8:30 a 14:30</p>
+      <form>
+        <label for="correo"><b>Suscríbete</b> Email:</label>
+        <input type="email" id="correo" name="correo" required />
+        <input type="submit" value="Enviar" />
+      </form>
+    </footer>
   </body>
 </html>
